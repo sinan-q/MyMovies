@@ -3,7 +3,7 @@ import chromadb
 from chromadb.utils import embedding_functions
 import os
 import asyncio
-from backend.utils.timing import log_execution_time
+from utils.timing import log_execution_time
 
 class RecommendationEngine:
     def __init__(self):

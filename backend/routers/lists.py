@@ -1,6 +1,6 @@
 from fastapi import APIRouter, HTTPException, BackgroundTasks
-from backend.dependencies import tmdb_service, db_service, recommendation_engine, enriched_cache
-from backend.tasks import process_and_embed_movies
+from dependencies import tmdb_service, db_service, recommendation_engine, enriched_cache
+from tasks import process_and_embed_movies
 import numpy as np
 
 router = APIRouter()

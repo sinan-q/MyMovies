@@ -1,5 +1,5 @@
 from fastapi import APIRouter, HTTPException
-from backend.dependencies import tmdb_service, db_service, recommendation_engine
+from dependencies import tmdb_service, db_service, recommendation_engine
 import numpy as np
 
 router = APIRouter()

@@ -2,7 +2,7 @@ import httpx
 import os
 import asyncio
 from .tmdb_cache import TMDBCacheService
-from backend.utils.timing import log_execution_time
+from utils.timing import log_execution_time
 
 class TMDBService:
     def __init__(self):

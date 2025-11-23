@@ -1,7 +1,7 @@
 from fastapi import APIRouter, BackgroundTasks
-from backend.models import MovieRateRequest
-from backend.dependencies import db_service
-from backend.tasks import process_and_embed_movies
+from models import MovieRateRequest
+from dependencies import db_service
+from tasks import process_and_embed_movies
 
 router = APIRouter()
 

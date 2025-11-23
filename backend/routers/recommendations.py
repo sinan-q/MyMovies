@@ -1,6 +1,6 @@
 from fastapi import APIRouter, HTTPException
 from typing import Optional
-from backend.dependencies import db_service, recommendation_engine, enriched_cache
+from dependencies import db_service, recommendation_engine, enriched_cache
 import numpy as np
 import traceback
 
@@ -121,7 +121,7 @@ async def recommend_movies(query: Optional[str] = None):
                 else:
                     # Fallback to API if metadata missing
                     print(f"Metadata missing for {composite_id}, fetching from API...", flush=True)
-                    from backend.dependencies import tmdb_service
+                    from dependencies import tmdb_service
                     
                     if media_type == 'tv':
                         details = await tmdb_service.get_tv_details(int(item_id))

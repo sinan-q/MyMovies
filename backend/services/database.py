@@ -1,8 +1,8 @@
 import os
 import asyncio
 from datetime import datetime
-from backend.services.db_connection import get_db_connection
-from backend.utils.timing import log_execution_time
+from services.db_connection import get_db_connection
+from utils.timing import log_execution_time
 
 class DatabaseService:
     def __init__(self):

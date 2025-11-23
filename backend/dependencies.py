@@ -1,7 +1,7 @@
-from backend.services.tmdb import TMDBService
-from backend.services.engine import RecommendationEngine
-from backend.services.database import DatabaseService
-from backend.services.enriched_cache import EnrichedCacheService
+from services.tmdb import TMDBService
+from services.engine import RecommendationEngine
+from services.database import DatabaseService
+from services.enriched_cache import EnrichedCacheService
 from dotenv import load_dotenv
 
 load_dotenv()

@@ -1,5 +1,5 @@
 from fastapi import APIRouter, HTTPException
-from backend.dependencies import db_service, recommendation_engine
+from dependencies import db_service, recommendation_engine
 
 router = APIRouter()
 

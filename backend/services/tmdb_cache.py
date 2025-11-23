@@ -2,7 +2,7 @@ import json
 import os
 from datetime import datetime, timedelta
 from typing import Optional, Dict, Any
-from backend.services.db_connection import get_db_connection
+from services.db_connection import get_db_connection
 
 class TMDBCacheService:
     def __init__(self):

@@ -1,7 +1,7 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from dotenv import load_dotenv
-from backend.routers import search, details, ratings, recommendations, lists, trending, user
+from routers import search, details, ratings, recommendations, lists, trending, user
 
 load_dotenv()
 
@@ -17,7 +17,7 @@ app.add_middleware(
 )
 
 # Add Performance Middleware
-from backend.middleware.performance import PerformanceMiddleware
+from middleware.performance import PerformanceMiddleware
 app.add_middleware(PerformanceMiddleware)
 
 @app.get("/")
@@ -35,11 +35,11 @@ app.include_router(user.router)
 
 @app.on_event("shutdown")
 async def shutdown_event():
-    from backend.dependencies import tmdb_service
-    from backend.services.db_connection import close_pool
+    from dependencies import tmdb_service
+    from services.db_connection import close_pool
     await tmdb_service.close()
     close_pool()
 
 if __name__ == "__main__":
     import uvicorn
-    uvicorn.run("backend.main:app", host="0.0.0.0", port=8000, reload=True)
+    uvicorn.run("main:app", host="0.0.0.0", port=8000, reload=True)

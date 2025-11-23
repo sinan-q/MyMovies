@@ -1,8 +1,8 @@
 from typing import List
 import asyncio
-from backend.services.tmdb import TMDBService
-from backend.services.engine import RecommendationEngine
-from backend.dependencies import tmdb_service, recommendation_engine
+from services.tmdb import TMDBService
+from services.engine import RecommendationEngine
+from dependencies import tmdb_service, recommendation_engine
 
 async def process_and_embed_movies(movies: List[dict]):
     print(f"Starting background embedding for {len(movies)} items...")

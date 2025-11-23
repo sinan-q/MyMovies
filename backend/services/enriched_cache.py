@@ -1,7 +1,7 @@
 import json
 import os
 from typing import Optional, Any
-from backend.services.db_connection import get_db_connection
+from services.db_connection import get_db_connection
 
 class EnrichedCacheService:
     """Service for caching enriched results (trending, lists, recommendations)"""
